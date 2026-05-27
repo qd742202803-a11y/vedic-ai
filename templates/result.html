@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Result</title>
+</head>
+
+<body>
+
+    <h1>Analysis Result</h1>
+
+    <h2>Ex Return Probability</h2>
+
+    <h1>{{score}}%</h1>
+
+    <p>{{conclusion}}</p>
+
+    <h2>Planet Positions</h2>
+
+    <ul>
+
+    {% for planet, deg in positions.items() %}
+
+        <li>
+            {{planet}} :
+            {{deg|round(2)}}°
+            {{signs(deg)}}
+        </li>
+
+    {% endfor %}
+
+    </ul>
+
+    <a href="/">
+        Back
+    </a>
+
+</body>
+
+</html>
